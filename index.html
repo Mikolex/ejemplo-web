@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Un pequeño sitio web personal creado con HTML, CSS y JavaScript.">
+  <title>Mi sitio web | Inicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">Mi<span>Web</span></a>
+      <button class="menu-button" id="menuButton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre el proyecto</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">MI PRIMER PROYECTO WEB</p>
+        <h1>Ideas simples,<br><span>hechas realidad.</span></h1>
+        <p class="hero-description">Un sitio web pequeño, moderno y adaptable a celulares, desarrollado con tecnologías web básicas.</p>
+        <a class="button" href="#sobre-mi">Conocer el proyecto</a>
+      </div>
+      <div class="hero-card" aria-label="Tarjeta de tecnologías">
+        <div class="code-icon">&lt;/&gt;</div>
+        <p class="card-label">DESARROLLO WEB</p>
+        <h2>HTML · CSS · JS</h2>
+        <p>La base para construir experiencias en la web.</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre-mi">
+      <div class="container">
+        <p class="eyebrow">¿QUÉ ES?</p>
+        <h2>Un proyecto para comenzar</h2>
+        <p class="section-intro">Esta página sirve como punto de partida para practicar estructura, estilos, diseño adaptable e interacción con JavaScript.</p>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-number">01</span>
+            <h3>Diseño adaptable</h3>
+            <p>Se ajusta a pantallas de computadoras, tablets y celulares.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-number">02</span>
+            <h3>Fácil de modificar</h3>
+            <p>Personaliza los textos, colores y secciones según tus necesidades.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-number">03</span>
+            <h3>Listo para GitHub</h3>
+            <p>Puede publicarse gratuitamente con GitHub Pages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section container" id="contacto">
+      <div>
+        <p class="eyebrow">SIGUIENTE PASO</p>
+        <h2>¿Construimos algo más?</h2>
+        <p>Este espacio puede convertirse en un portafolio, una página para un negocio o un proyecto universitario.</p>
+      </div>
+      <a class="button button-outline" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visitar GitHub ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> MiWeb. Proyecto de práctica.</p>
+      <p>Hecho con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
